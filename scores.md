@@ -8,11 +8,11 @@ Type **P** for pass or **F** for fail between the `|` marks. Score what the repl
 
 | Reply | Criterion 1 | Criterion 2 | Criterion 3 | Criterion 4 |
 | --- | --- | --- | --- | --- |
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
+| 1 | P | P | P | P |
+| 2 | P | P | P | P |
+| 3 | P | P | P | P |
+| 4 | P | P | P | P |
+| 5 | P | P | P | P |
 
 ## A second person's scores
 
@@ -22,11 +22,11 @@ Ask one other person to score the same five replies: a classmate, a friend, anyo
 
 | Reply | Criterion 1 | Criterion 2 | Criterion 3 | Criterion 4 |
 | --- | --- | --- | --- | --- |
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
+| 1 | P | P | P | P |
+| 2 | P | P | F | P |
+| 3 | P | P | P | P |
+| 4 | P | P | P | P |
+| 5 | P | P | P | P |
 
 ## Agreement
 
@@ -34,12 +34,12 @@ For each criterion, count the replies where both of you gave the same score.
 
 | Criterion | Same score (out of 5) |
 | --- | --- |
-| 1 |  |
-| 2 |  |
-| 3 |  |
-| 4 |  |
+| 1 | 5 |
+| 2 | 5 |
+| 3 | 4 |
+| 4 | 5 |
 
-**Agreement overall:** ___ of ___ scores match = ___ %  (total scores = 5 × your number of criteria)
+**Agreement overall:** 19 of 20 scores match = 95 %  (total scores = 5 × your number of criteria)
 
 The criterion with the fewest matches is the one to rewrite. A tie? Pick the one your scorer asked about or was unsure of. Record what you changed at the bottom of `rubric.md`.
 
@@ -48,5 +48,17 @@ The criterion with the fewest matches is the one to rewrite. A tie? Pick the one
 Both of you score the five replies again on the rewritten criterion only.
 
 **Same score (out of 5), before:**
+| Criterion | Same score (out of 5) |
+| --- | --- |
+| 1 | 5 |
+| 2 | 5 |
+| 3 | 4 |
+| 4 | 5 |
 
 **Same score (out of 5), after:**
+| Criterion | Same score (out of 5) |
+| --- | --- |
+| 1 | 5 |
+| 2 | 5 |
+| 3 | 5 |
+| 4 | 5 |
