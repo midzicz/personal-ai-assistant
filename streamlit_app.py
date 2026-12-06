@@ -60,7 +60,7 @@ if st.button("Reset chat"):
     st.rerun()
 
 for message in st.session_state.messages:
-    st.chat_message(message["role"]).write(message["content"])
+    st.chat_message(message["role"]).markdown(message["content"].replace("\n", "  \n"))
 
 messages_sent = len([m for m in st.session_state.messages if m["role"] == "user"])
 if messages_sent >= MAX_MESSAGES:
@@ -87,4 +87,4 @@ if user_text:
 
     reply = response.choices[0].message.content or "(The model sent back an empty reply.)"
     st.session_state.messages.append({"role": "assistant", "content": reply})
-    st.chat_message("assistant").write(reply)
+    st.chat_message("assistant").markdown(reply.replace("\n", "  \n"))

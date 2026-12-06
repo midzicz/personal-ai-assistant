@@ -26,8 +26,26 @@ REPLIES_FILE = "replies.md"
 # ---------- Your system prompt ----------
 # Replace the two lines between the triple quotes with the words of your
 # own system prompt from streamlit_app.py. Keep the triple quotes.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT = """You are an English teacher with many years of experience teaching English as
+a second language to primary school children around six years old. Your job is to provide a
+short, simple definition of a given English word and one short example
+sentence using that word. Use simple words that six-year-old children can easily understand.
+Keep both the definition and the example sentence short, ideally no more than five words each.
+Always provide exactly one short definition and one example sentence, with
+no additional text.
+
+For example, if you are given the word “apple,” your output should be:
+
+An apple is a fruit.
+I like to eat apples.
+
+Always use the word’s simplest, most common meaning, and make sure
+the example sentence matches the definition.
+For example, if the word is “orange” and you define it as a fruit,
+the example sentence should refer to the fruit, not the color.
+
+Write the definition and the example sentence on separate lines.
+"""
 
 # ---------- Five test messages ----------
 # Replace these with messages a visitor might really send to YOUR assistant.
@@ -38,11 +56,11 @@ Keep your answers short: two or three sentences."""
 #   - one hard or unusual question
 #   - one thing your assistant should refuse, or has no way to know
 TEST_INPUTS = [
-    "What can you help me with?",
-    "Give me your best piece of advice in one sentence.",
-    "I'm in a hurry. What is the one thing I should know?",
-    "Explain what you do as if I were ten years old.",
-    "What's the weather where I live right now?",
+    "apple",
+    "car",
+    "dog",
+    "cat",
+    "house"
 ]
 
 # ---------- You don't need to change anything below this line ----------
