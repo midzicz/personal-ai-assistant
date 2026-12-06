@@ -55,6 +55,10 @@ st.title(TITLE)
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
+if st.button("Reset chat"):
+    st.session_state.messages = []
+    st.rerun()
+
 for message in st.session_state.messages:
     st.chat_message(message["role"]).write(message["content"])
 
