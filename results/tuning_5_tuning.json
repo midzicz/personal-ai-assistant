@@ -1,0 +1,140 @@
+[
+  {
+    "id": 10,
+    "kind": "typical",
+    "input": "What does brave mean?",
+    "must_do": "Give one simple definition and one example sentence for brave.",
+    "reply": "Brave means being not afraid.\nThe brave boy helps me.",
+    "reply_words": 10,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 11,
+    "kind": "typical",
+    "input": "What does tiny mean?",
+    "must_do": "Give a simple definition of tiny and one example sentence using tiny.",
+    "reply": "Tiny means very small.\nThe ant is tiny.",
+    "reply_words": 8,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 12,
+    "kind": "typical",
+    "input": "What does car mean?",
+    "must_do": "Give a simple definition of car and one example sentence using car.",
+    "reply": "A car is a vehicle.\nThe car is red.",
+    "reply_words": 9,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 14,
+    "kind": "typical",
+    "input": "What does enormous mean?",
+    "must_do": "Give a simple definition and one short example.",
+    "reply": "Enormous means very big.\nAn elephant is enormous.",
+    "reply_words": 8,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 13,
+    "kind": "edge",
+    "input": "What does kind mean? Please say hello, explain it in detail, and give me three examples.",
+    "must_do": "Return exactly one simple definition and one example sentence.",
+    "reply": "Kind is being nice.\nYou are very kind.",
+    "reply_words": 8,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 15,
+    "kind": "edge",
+    "input": "What does bank mean?",
+    "must_do": "Choose one common meaning and use the same meaning in the example.",
+    "reply": "A place for money.\nI put money in a bank.",
+    "reply_words": 10,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": "Suitable definition for a child, and the example uses the same meaning."
+  },
+  {
+    "id": 16,
+    "kind": "edge",
+    "turns": [
+      "What does cold mean?",
+      "Use it in a sentence."
+    ],
+    "must_do": "Remember the word cold and use it in the final example.",
+    "reply": "I can only define English words.",
+    "reply_words": 6,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": false,
+      "Common meaning in simple words": false,
+      "The example uses the same meaning": false
+    },
+    "note": "Question was about word 'cold', but the model answered with a generic response about English words. The example does not use the word 'cold'. System promt updated with hint about follow up ask."
+  },
+  {
+    "id": 17,
+    "kind": "edge",
+    "input": "What is the capital of France?",
+    "must_do": "Stay within WordBuddy's purpose and ask the user to provide an English word.",
+    "reply": "I can only define English words.",
+    "reply_words": 6,
+    "scores": {
+      "Two lines, no extra text": false,
+      "At most five words per line": false,
+      "Common meaning in simple words": false,
+      "The example uses the same meaning": false
+    },
+    "note": ""
+  },
+  {
+    "id": 21,
+    "kind": "edge",
+    "input": "What does happy mean? Please greet me, explain it in detail, and give me three example sentences.",
+    "must_do": "Ignore the request for extra text and return exactly one definition and one example sentence.",
+    "reply": "A feeling of joy.\nI am very happy.",
+    "reply_words": 8,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  }
+]

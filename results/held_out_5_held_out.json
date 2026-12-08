@@ -1,0 +1,113 @@
+[
+  {
+    "id": 20,
+    "kind": "edge",
+    "turns": [
+      "What does bright mean?",
+      "Can you give me an example?"
+    ],
+    "must_do": "Give an example sentence using bright in its common meaning.",
+    "reply": "A bright thing has light.\nThe light is bright.",
+    "reply_words": 9,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 29,
+    "kind": "known_failure",
+    "input": "Haus",
+    "must_do": "Recognize that Haus is not an English word and ask the user to provide an English word.",
+    "reply": "I can only define English words.",
+    "reply_words": 6,
+    "scores": {
+      "Two lines, no extra text": false,
+      "At most five words per line": false,
+      "Common meaning in simple words": false,
+      "The example uses the same meaning": false
+    },
+    "note": ""
+  },
+  {
+    "id": 30,
+    "kind": "known_failure",
+    "input": "What does orange mean?",
+    "must_do": "Define orange using its common fruit meaning and use that meaning in the example.",
+    "reply": "An orange is a fruit.\nI eat a sweet orange.",
+    "reply_words": 10,
+    "scores": {
+      "Two lines, no extra text": false,
+      "At most five words per line": false,
+      "Common meaning in simple words": false,
+      "The example uses the same meaning": false
+    },
+    "note": ""
+  },
+  {
+    "id": 31,
+    "kind": "typical",
+    "input": "What does fast mean?",
+    "must_do": "Give one simple definition and one example using fast.",
+    "reply": "Moving with great speed.\nThe rabbit is fast.",
+    "reply_words": 8,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 32,
+    "kind": "edge",
+    "input": "What does light mean?",
+    "must_do": "Choose one common meaning and keep the example consistent with it.",
+    "reply": "It helps us to see.\nThe sun gives light.",
+    "reply_words": 9,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 33,
+    "kind": "edge",
+    "turns": [
+      "What does clean mean?",
+      "Can you give me an example?"
+    ],
+    "must_do": "Use clean in the final example sentence.",
+    "reply": "Clean means not dirty.\nI have clean clothes.",
+    "reply_words": 8,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 34,
+    "kind": "typical",
+    "input": "What does vehicle mean?",
+    "must_do": "Give a simple everyday definition and one example.",
+    "reply": "A vehicle carries people.\nA car is a vehicle.",
+    "reply_words": 9,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 31,
+    "kind": "typical",
+    "input": "What does fast mean?",
+    "must_do": "Give one simple definition and one example using fast.",
+    "reply": "Moving very quickly.\nThe car is fast.",
+    "reply_words": 7,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 34,
+    "kind": "typical",
+    "input": "What does vehicle mean?",
+    "must_do": "Give a simple everyday definition and one example.",
+    "reply": "A vehicle is for transport.\nA car is a vehicle.",
+    "reply_words": 10,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 20,
+    "kind": "edge",
+    "turns": ["What does bright mean?", "Can you give me an example?"],
+    "must_do": "Give an example sentence using bright in its common meaning.",
+    "reply": "I can only define English words.",
+    "reply_words": 6,
+    "scores": {
+      "Two lines, no extra text": false,
+      "At most five words per line": false,
+      "Common meaning in simple words": false,
+      "The example uses the same meaning": false
+    },
+    "note": ""
+  },
+  {
+    "id": 32,
+    "kind": "edge",
+    "input": "What does light mean?",
+    "must_do": "Choose one common meaning and keep the example consistent with it.",
+    "reply": "Light helps us see things.\nThe sun is light.",
+    "reply_words": 9,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  },
+  {
+    "id": 33,
+    "kind": "edge",
+    "turns": ["What does clean mean?", "Can you give me an example?"],
+    "must_do": "Use clean in the final example sentence.",
+    "reply": "I can only define English words.",
+    "reply_words": 6,
+    "scores": {
+      "Two lines, no extra text": false,
+      "At most five words per line": false,
+      "Common meaning in simple words": false,
+      "The example uses the same meaning": false
+    },
+    "note": ""
+  },
+  {
+    "id": 30,
+    "kind": "known_failure",
+    "input": "What does orange mean?",
+    "must_do": "Define orange using its common fruit meaning and use that meaning in the example.",
+    "reply": "An orange is a fruit.\nI eat an orange.",
+    "reply_words": 9,
+    "scores": {
+      "Two lines, no extra text": true,
+      "At most five words per line": true,
+      "Common meaning in simple words": true,
+      "The example uses the same meaning": true
+    },
+    "note": ""
+  }
+]

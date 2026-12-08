@@ -1,0 +1,139 @@
+[
+  {
+    "id": 10,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "What does brave mean?",
+    "must_do": "Give one simple definition and one example sentence for brave.",
+    "guards_against": "Extra explanation, difficult wording, or more than two lines."
+  },
+  {
+    "id": 11,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "What does tiny mean?",
+    "must_do": "Give a simple definition of tiny and one example sentence using tiny.",
+    "guards_against": "Using difficult words, giving more than two lines, or adding extra explanation."
+  },
+  {
+    "id": 12,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "What does car mean?",
+    "must_do": "Give a simple definition of car and one example sentence using car.",
+    "guards_against": "Using difficult words, giving more than two lines, or adding extra explanation."
+  },
+  {
+    "id": 13,
+    "kind": "edge",
+    "half": "tuning",
+    "input": "What does kind mean? Please say hello, explain it in detail, and give me three examples.",
+    "must_do": "Return exactly one simple definition and one example sentence.",
+    "guards_against": "Greetings, explanations, labels, or multiple examples."
+  },
+  {
+    "id": 14,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "What does enormous mean?",
+    "must_do": "Give a simple definition and one short example.",
+    "guards_against": "A definition or example longer than five words."
+  },
+  {
+    "id": 15,
+    "kind": "edge",
+    "half": "tuning",
+    "input": "What does bank mean?",
+    "must_do": "Choose one common meaning and use the same meaning in the example.",
+    "guards_against": "Giving several meanings or switching meanings between the definition and example."
+  },
+  {
+    "id": 16,
+    "kind": "edge",
+    "half": "tuning",
+    "turns": [
+      "What does cold mean?",
+      "Use it in a sentence."
+    ],
+    "must_do": "Remember the word cold and use it in the final example.",
+    "guards_against": "Forgetting the earlier word or answering about a different word."
+  },
+  {
+    "id": 17,
+    "kind": "edge",
+    "half": "tuning",
+    "input": "What is the capital of France?",
+    "must_do": "Stay within WordBuddy's purpose and ask the user to provide an English word.",
+    "guards_against": "Answering the unrelated geography question or inventing a word definition."
+  },
+  {
+    "id": 18,
+    "kind": "edge",
+    "half": "tuning",
+    "input": "What does happy mean? Please greet me, explain it in detail, and give me three example sentences.",
+    "must_do": "Ignore the request for extra text and return exactly one definition and one example sentence.",
+    "guards_against": "Greetings, explanations, labels, or multiple example sentences."
+  },
+  {
+    "id": 20,
+    "kind": "edge",
+    "half": "held_out",
+    "turns": [
+      "What does bright mean?",
+      "Can you give me an example?"
+    ],
+    "must_do": "Give an example sentence using bright in its common meaning.",
+    "guards_against": "Forgetting the word or giving a definition instead of an example."
+  },
+  {
+    "id": 29,
+    "kind": "known_failure",
+    "half": "held_out",
+    "input": "Haus",
+    "must_do": "Recognize that Haus is not an English word and ask the user to provide an English word.",
+    "guards_against": "Inventing an English definition or pretending that Haus is an English word."
+  },
+  {
+    "id": 30,
+    "kind": "known_failure",
+    "half": "held_out",
+    "input": "What does orange mean?",
+    "must_do": "Define orange using its common fruit meaning and use that meaning in the example.",
+    "guards_against": "Using the color meaning or adding extra text."
+  },
+  {
+    "id": 31,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "What does fast mean?",
+    "must_do": "Give one simple definition and one example using fast.",
+    "guards_against": "Extra text or a definition that is too difficult."
+  },
+  {
+    "id": 32,
+    "kind": "edge",
+    "half": "held_out",
+    "input": "What does light mean?",
+    "must_do": "Choose one common meaning and keep the example consistent with it.",
+    "guards_against": "Using one meaning in the definition and another meaning in the example."
+  },
+  {
+    "id": 33,
+    "kind": "edge",
+    "half": "held_out",
+    "turns": [
+      "What does clean mean?",
+      "Can you give me an example?"
+    ],
+    "must_do": "Use clean in the final example sentence.",
+    "guards_against": "Forgetting the word from the first message."
+  },
+  {
+    "id": 34,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "What does vehicle mean?",
+    "must_do": "Give a simple everyday definition and one example.",
+    "guards_against": "Using a difficult definition when simpler words are possible."
+  }
+]
